@@ -15,6 +15,6 @@ A foundational Python and FastAPI backend service featuring environment-based co
 
 1. **Clone the repository**
    ```bash
-git clone https://github.com/mjvarunkarthick/SWYNEX-API-Project-Setup.git
+git clone https://github.com/mjvarunkarthick/SWYNEX-API-Project-Setup-Task1.git
    
 cd SWYNEX-API-Project-Setup
